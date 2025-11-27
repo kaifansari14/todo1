@@ -7,7 +7,7 @@ router.get("/getuser", async(req,res) => {
     try {
         let allUsers = await readFiles();
         console.log(allUsers);
-        res.status(200).json({ msg:allUsers}) 
+        res.status(200).json({ msg: "Test Api's"}) 
     } catch (error) {
         console.log(error);
         res.status(500).json({ msg: error})
